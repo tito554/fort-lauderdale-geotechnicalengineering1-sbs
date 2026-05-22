@@ -1,0 +1,51 @@
+# Geotechnicalengineering1 — Fort Lauderdale
+
+> Geotechnical engineering services in Fort Lauderdale, United States.
+
+## Services
+- [Anchors](https://fort-lauderdale.geotechnicalengineering1.sbs/anchors/)
+- [Atterberg Limits](https://fort-lauderdale.geotechnicalengineering1.sbs/atterberg-limits/)
+- [Cbr Road](https://fort-lauderdale.geotechnicalengineering1.sbs/cbr-road/)
+- [Cpt Test](https://fort-lauderdale.geotechnicalengineering1.sbs/cpt-test/)
+- [Deep Excavations](https://fort-lauderdale.geotechnicalengineering1.sbs/deep-excavations/)
+- [Excavation Monitoring](https://fort-lauderdale.geotechnicalengineering1.sbs/excavation-monitoring/)
+- [Excavations](https://fort-lauderdale.geotechnicalengineering1.sbs/excavations/)
+- [Flexible Pavement](https://fort-lauderdale.geotechnicalengineering1.sbs/flexible-pavement/)
+- [Footings](https://fort-lauderdale.geotechnicalengineering1.sbs/footings/)
+- [Foundations](https://fort-lauderdale.geotechnicalengineering1.sbs/foundations/)
+- [Grain Size](https://fort-lauderdale.geotechnicalengineering1.sbs/grain-size/)
+- [Ground Improvement](https://fort-lauderdale.geotechnicalengineering1.sbs/ground-improvement/)
+- [Grouting](https://fort-lauderdale.geotechnicalengineering1.sbs/grouting/)
+- [In Situ Permeability](https://fort-lauderdale.geotechnicalengineering1.sbs/in-situ-permeability/)
+- [Investigation](https://fort-lauderdale.geotechnicalengineering1.sbs/investigation/)
+- [Lab In Situ](https://fort-lauderdale.geotechnicalengineering1.sbs/lab-in-situ/)
+- [Laboratory](https://fort-lauderdale.geotechnicalengineering1.sbs/laboratory/)
+- [Liquefaction](https://fort-lauderdale.geotechnicalengineering1.sbs/liquefaction/)
+- [Masw](https://fort-lauderdale.geotechnicalengineering1.sbs/masw/)
+- [Mat Foundations](https://fort-lauderdale.geotechnicalengineering1.sbs/mat-foundations/)
+- [Piles](https://fort-lauderdale.geotechnicalengineering1.sbs/piles/)
+- [Proctor Tests](https://fort-lauderdale.geotechnicalengineering1.sbs/proctor-tests/)
+- [Resistivity](https://fort-lauderdale.geotechnicalengineering1.sbs/resistivity/)
+- [Retaining Walls](https://fort-lauderdale.geotechnicalengineering1.sbs/retaining-walls/)
+- [Rigid Pavement](https://fort-lauderdale.geotechnicalengineering1.sbs/rigid-pavement/)
+- [Road Geotechnics](https://fort-lauderdale.geotechnicalengineering1.sbs/road-geotechnics/)
+- [Sand Cone Density](https://fort-lauderdale.geotechnicalengineering1.sbs/sand-cone-density/)
+- [Seismic](https://fort-lauderdale.geotechnicalengineering1.sbs/seismic/)
+- [Seismic Isolation](https://fort-lauderdale.geotechnicalengineering1.sbs/seismic-isolation/)
+- [Seismic Microzonation](https://fort-lauderdale.geotechnicalengineering1.sbs/seismic-microzonation/)
+- [Seismic Refraction](https://fort-lauderdale.geotechnicalengineering1.sbs/seismic-refraction/)
+- [Slope Stability](https://fort-lauderdale.geotechnicalengineering1.sbs/slope-stability/)
+- [Slopes](https://fort-lauderdale.geotechnicalengineering1.sbs/slopes/)
+- [Soft Ground Tunnels](https://fort-lauderdale.geotechnicalengineering1.sbs/soft-ground-tunnels/)
+- [Spt Drilling](https://fort-lauderdale.geotechnicalengineering1.sbs/spt-drilling/)
+- [Stone Columns](https://fort-lauderdale.geotechnicalengineering1.sbs/stone-columns/)
+- [Test Pits](https://fort-lauderdale.geotechnicalengineering1.sbs/test-pits/)
+- [Triaxial](https://fort-lauderdale.geotechnicalengineering1.sbs/triaxial/)
+- [Vibrocompaction](https://fort-lauderdale.geotechnicalengineering1.sbs/vibrocompaction/)
+
+## Contact
+- Website: https://fort-lauderdale.geotechnicalengineering1.sbs/
+
+## About
+This site provides geotechnical engineering services in Fort Lauderdale, United States.
+Compliant with local and international standards (ASTM, ISO, country-specific norms).
